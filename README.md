@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/alkindi-dev-banner.jpg" alt="ALKINDI DEV — Ibrahim Al-Kindi" width="100%" />
+  <img src="./assets/alkindi-dev-banner.webp" alt="ALKINDI DEV — Ibrahim Al-Kindi" width="100%" />
   <br/><br/>
   <a href="https://github.com/ibrahimalkindi07-hash?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-30363d?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
   <a href="https://github.com/ibrahimalkindi07-hash/nexa"><img src="https://img.shields.io/badge/NEXA-Messaging%20%26%20Voice-5865F2?style=for-the-badge" alt="NEXA" /></a>
