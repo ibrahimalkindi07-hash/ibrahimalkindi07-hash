@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
+<title id="title">ALKINDI DEV — software systems map</title>
+<desc id="desc">An isometric 3D stack showing interface, application logic, platform services, and data layers connected as one software system.</desc>
+<defs>
+  <linearGradient id="topBlue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F9BFF"/><stop offset="1" stop-color="#3167D5"/></linearGradient>
+  <linearGradient id="topViolet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9A82FF"/><stop offset="1" stop-color="#6552C9"/></linearGradient>
+  <linearGradient id="topSlate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#53657E"/><stop offset="1" stop-color="#34445A"/></linearGradient>
+  <linearGradient id="topMint" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#54D6C1"/><stop offset="1" stop-color="#269E91"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1200" height="540" rx="24" fill="#0C1220"/>
+<path d="M42 58H1158" stroke="#26344A"/>
+<text x="64" y="43" fill="#A8B8D0" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">ALKINDI DEV / SYSTEMS MAP</text>
+<text x="64" y="100" fill="#F3F6FC" font-family="Arial,sans-serif" font-size="31" font-weight="700">From interface to infrastructure</text>
+<text x="64" y="129" fill="#91A0B7" font-family="Arial,sans-serif" font-size="16">A simplified view of the layers behind the software I build.</text>
+<ellipse cx="420" cy="440" rx="285" ry="42" fill="#000" opacity=".42" filter="url(#shadow)"/>
+<!-- bottom data layer -->
+<g>
+ <path d="M150 386L405 276L660 386L405 497Z" fill="url(#topMint)"/>
+ <path d="M150 386L405 497V520L150 409Z" fill="#16796F"/>
+ <path d="M405 497L660 386V409L405 520Z" fill="#105D59"/>
+ <path d="M180 386L405 290L630 386L405 482Z" fill="none" stroke="#B7FFF2" stroke-opacity=".35"/>
+</g>
+<!-- systems layer -->
+<g>
+ <path d="M150 300L405 190L660 300L405 411Z" fill="url(#topSlate)"/>
+ <path d="M150 300L405 411V434L150 323Z" fill="#29394F"/>
+ <path d="M405 411L660 300V323L405 434Z" fill="#1D2A3B"/>
+ <path d="M180 300L405 204L630 300L405 396Z" fill="none" stroke="#A8C0E3" stroke-opacity=".38"/>
+</g>
+<!-- application layer -->
+<g>
+ <path d="M150 214L405 104L660 214L405 325Z" fill="url(#topViolet)"/>
+ <path d="M150 214L405 325V348L150 237Z" fill="#5140A8"/>
+ <path d="M405 325L660 214V237L405 348Z" fill="#3E3285"/>
+ <path d="M180 214L405 118L630 214L405 310Z" fill="none" stroke="#E0D9FF" stroke-opacity=".42"/>
+</g>
+<!-- interface layer -->
+<g>
+ <path d="M150 128L405 18L660 128L405 239Z" fill="url(#topBlue)"/>
+ <path d="M150 128L405 239V262L150 151Z" fill="#2855B0"/>
+ <path d="M405 239L660 128V151L405 262Z" fill="#1D438F"/>
+ <path d="M180 128L405 32L630 128L405 224Z" fill="none" stroke="#D9ECFF" stroke-opacity=".5"/>
+</g>
+<!-- small connected nodes -->
+<g fill="#EAF3FF">
+ <circle cx="405" cy="74" r="5"/><circle cx="340" cy="104" r="4"/><circle cx="470" cy="104" r="4"/>
+</g>
+<g stroke="#D9E8FF" stroke-opacity=".55" stroke-width="2" fill="none">
+ <path d="M405 74L340 104M405 74L470 104"/>
+ <path d="M660 128L735 128L770 155"/>
+ <path d="M660 214L735 214L770 241"/>
+ <path d="M660 300L735 300L770 327"/>
+ <path d="M660 386L735 386L770 413"/>
+</g>
+<!-- labels -->
+<g font-family="Arial,sans-serif">
+ <text x="790" y="151" fill="#72AEFF" font-size="13" letter-spacing="2">01 / EXPERIENCE</text>
+ <text x="790" y="180" fill="#F3F6FC" font-size="25" font-weight="700">Interface</text>
+ <text x="790" y="204" fill="#A7B4C8" font-size="15">Screens · Navigation · Interaction</text>
+ <text x="790" y="237" fill="#AA96FF" font-size="13" letter-spacing="2">02 / PRODUCT</text>
+ <text x="790" y="266" fill="#F3F6FC" font-size="25" font-weight="700">Application</text>
+ <text x="790" y="290" fill="#A7B4C8" font-size="15">Features · Workflows · Logic</text>
+ <text x="790" y="323" fill="#A6B9D5" font-size="13" letter-spacing="2">03 / FOUNDATION</text>
+ <text x="790" y="352" fill="#F3F6FC" font-size="25" font-weight="700">Systems</text>
+ <text x="790" y="376" fill="#A7B4C8" font-size="15">Platform · Services · Integration</text>
+ <text x="790" y="409" fill="#5CE0CA" font-size="13" letter-spacing="2">04 / PERSISTENCE</text>
+ <text x="790" y="438" fill="#F3F6FC" font-size="25" font-weight="700">Data</text>
+ <text x="790" y="462" fill="#A7B4C8" font-size="15">Storage · State · Reliability</text>
+</g>
+<path d="M64 495H1136" stroke="#26344A"/>
+<text x="64" y="520" fill="#74849B" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.4">DESIGN / BUILD / TEST / IMPROVE</text>
+<text x="1136" y="520" fill="#74849B" font-family="Arial,sans-serif" font-size="13" text-anchor="end">IBRAHIM AL-KINDI</text>
+</svg>
