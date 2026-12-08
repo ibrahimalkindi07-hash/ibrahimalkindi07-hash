@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="t d">
+<title id="t">Software engineering workflow</title>
+<desc id="d">A restrained technical workflow showing product definition, interface design, implementation, verification, and iteration.</desc>
+<defs>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#3987F6"/><stop offset=".55" stop-color="#8171E8"/><stop offset="1" stop-color="#4D9FBD"/></linearGradient>
+ <linearGradient id="node" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#182943"/><stop offset="1" stop-color="#111C2E"/></linearGradient>
+</defs>
+<rect width="1200" height="310" rx="18" fill="#0C1422"/>
+<text x="54" y="49" fill="#8FA4C2" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">ENGINEERING PROCESS</text>
+<text x="54" y="82" fill="#F2F6FC" font-family="Arial,sans-serif" font-size="25" font-weight="700">From problem to working software</text>
+<path d="M145 167H1055" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+ <g transform="translate(145 167)">
+  <circle r="35" fill="#14243B" stroke="#438EF4" stroke-width="2"/>
+  <text y="7" fill="#8BB8FF" font-size="20" font-weight="700">01</text>
+  <text y="68" fill="#F1F5FB" font-size="17" font-weight="700">Define</text>
+  <text y="91" fill="#94A4BA" font-size="12">Problem &amp; scope</text>
+ </g>
+ <g transform="translate(372 167)">
+  <circle r="35" fill="#1A2340" stroke="#7771E5" stroke-width="2"/>
+  <text y="7" fill="#B0A8FF" font-size="20" font-weight="700">02</text>
+  <text y="68" fill="#F1F5FB" font-size="17" font-weight="700">Design</text>
+  <text y="91" fill="#94A4BA" font-size="12">Structure &amp; UX</text>
+ </g>
+ <g transform="translate(600 167)">
+  <circle r="35" fill="#1B2940" stroke="#658FD8" stroke-width="2"/>
+  <text y="7" fill="#A9C8FF" font-size="20" font-weight="700">03</text>
+  <text y="68" fill="#F1F5FB" font-size="17" font-weight="700">Build</text>
+  <text y="91" fill="#94A4BA" font-size="12">Code &amp; integrate</text>
+ </g>
+ <g transform="translate(828 167)">
+  <circle r="35" fill="#172B3A" stroke="#4D9FBD" stroke-width="2"/>
+  <text y="7" fill="#8BD5E8" font-size="20" font-weight="700">04</text>
+  <text y="68" fill="#F1F5FB" font-size="17" font-weight="700">Verify</text>
+  <text y="91" fill="#94A4BA" font-size="12">Test &amp; debug</text>
+ </g>
+ <g transform="translate(1055 167)">
+  <circle r="35" fill="#1B2B36" stroke="#62A9A0" stroke-width="2"/>
+  <text y="7" fill="#9AD8CE" font-size="20" font-weight="700">05</text>
+  <text y="68" fill="#F1F5FB" font-size="17" font-weight="700">Iterate</text>
+  <text y="91" fill="#94A4BA" font-size="12">Refine &amp; improve</text>
+ </g>
+</g>
+<text x="600" y="282" fill="#71839C" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" letter-spacing="1.4">A CONTINUOUS, TEST-DRIVEN PRODUCT CYCLE</text>
+</svg>
