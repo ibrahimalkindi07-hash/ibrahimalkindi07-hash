@@ -2,8 +2,8 @@
 
   <img src="./assets/alkindi-dev-banner.webp" alt="ALKINDI DEV — Ibrahim Al-Kindi" width="100%" />
 
-  <p><strong>INDEPENDENT SOFTWARE DEVELOPER</strong></p>
-  <p>Desktop software · Communication platforms · Product engineering</p>
+  <p><strong>ASPIRING DESIGN ENGINEER · SOFTWARE DEVELOPER · TECHNOLOGY FOUNDER</strong></p>
+  <p>Product design · User experience · Software engineering · Systems thinking</p>
 
   <p>
     <a href="https://github.com/ibrahimalkindi07-hash?tab=repositories">REPOSITORIES</a>
@@ -15,11 +15,25 @@
 
 ---
 
-## Profile
+## About
 
-I'm **Ibrahim Al-Kindi**, an independent software developer focused on building desktop applications, communication platforms, system interfaces, and practical AI software.
+I'm **Ibrahim Al-Kindi**, an independent builder developing my skills across design engineering, software development, and technology product creation.
 
-My work spans product design and implementation: shaping the user experience, structuring application components, integrating services, and improving reliability through iteration.
+I'm interested in the full journey of making a product: understanding a problem, shaping the experience, designing the interface, planning how the system works, building the software, and refining it through feedback.
+
+My long-term direction is to become a **design engineer** who can connect thoughtful design with practical engineering — creating products that are useful, well-crafted, and technically sound.
+
+## Focus areas
+
+| Discipline | What I'm interested in |
+|:--|:--|
+| **Design engineering** | Turning concepts and requirements into practical product experiences |
+| **UI / UX design** | Interface structure, interaction design, usability, and visual consistency |
+| **Product design** | Product direction, user needs, workflows, and feature planning |
+| **Software engineering** | Application structure, implementation, debugging, and maintainability |
+| **Systems design** | Understanding how interfaces, application logic, services, and data fit together |
+| **AI & emerging technology** | Exploring intelligent software and new ways to build useful tools |
+| **Entrepreneurship** | Building independent products and learning how technology businesses work |
 
 ## Systems architecture
 
@@ -27,11 +41,18 @@ My work spans product design and implementation: shaping the user experience, st
   <img src="./assets/software-systems-map.svg" alt="Isometric software architecture diagram showing interface, application, systems, and data layers" width="100%" />
 </p>
 
-## Engineering workflow
+## How I approach building
 
 <p align="center">
   <img src="./assets/engineering-workflow.svg" alt="Engineering workflow: define, design, build, verify, and iterate" width="100%" />
 </p>
+
+1. **Understand** — define the problem and who the product is for.
+2. **Design** — map the user journey, structure, and interface.
+3. **Plan** — break the product into clear components and technical tasks.
+4. **Build** — implement the smallest useful version.
+5. **Verify** — test functionality, usability, and reliability.
+6. **Improve** — use feedback to refine the product.
 
 ## Selected projects
 
@@ -40,69 +61,66 @@ My work spans product design and implementation: shaping the user experience, st
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ibrahimalkindi07-hash/nexa">NEXA</a></h3>
       <p>A cross-platform communication product concept for Windows and Android, organised around workspaces, channels, and direct communication.</p>
-      <sub>Product design · Application development · Communication</sub>
+      <sub>Product concept · Interface design · Application development</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ibrahimalkindi07-hash/nexus-os">Nexus OS</a></h3>
       <p>A Windows desktop environment project exploring a custom workspace interface, window management, and integrated applications.</p>
-      <sub>Desktop environment · Interface engineering</sub>
+      <sub>System concepts · Desktop interface · Application integration</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ibrahimalkindi07-hash/nova-ai">Nova AI</a></h3>
       <p>A Windows desktop assistant project developed through multiple iterations.</p>
-      <sub>C# · .NET · WPF · Python</sub>
+      <sub>Desktop software · Assistant workflows</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ibrahimalkindi07-hash/nexa-server">NEXA Server</a></h3>
       <p>Private backend repository associated with the NEXA application.</p>
-      <sub>Backend development</sub>
+      <sub>Backend concepts · Application services</sub>
     </td>
   </tr>
 </table>
 
-## Engineering interests
+## Tools & technologies
 
-| Area | Focus |
-|:--|:--|
-| Application engineering | Desktop and cross-platform software |
-| Interface engineering | Layout systems, usability, responsive UI |
-| Systems integration | Application services and platform components |
-| AI development | AI-assisted workflows and experimental software |
-| Product development | From early concept through implementation and refinement |
+These are technologies and tools I work with or explore as I develop my engineering skills.
 
-## Technology stack
-
-**Languages & application development**
+**Programming & application development**
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=python,cs,dotnet,js,kotlin,html,css&theme=dark" alt="Python, C sharp, .NET, JavaScript, Kotlin, HTML and CSS" />
 </div>
 
-**Platforms & infrastructure**
+**Platforms, data & development workflow**
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=windows,electron,androidstudio,sqlite,docker,git,github&theme=dark" alt="Windows, Electron, Android Studio, SQLite, Docker, Git and GitHub" />
 </div>
 
-**Development environment & AI tools**
+**Development environment & AI-assisted tools**
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="Visual Studio Code" />
   &nbsp; Codex &nbsp;·&nbsp; Claude
 </div>
 
-## Development principles
+## Principles
 
-- Prioritise a clear product purpose and usable interface.
-- Keep software components understandable and maintainable.
-- Build incrementally and verify changes.
-- Treat performance, reliability, and usability as part of the product.
-- Improve through testing, feedback, and iteration.
+- **Clarity over clutter** — make interfaces and systems easy to understand.
+- **Function before decoration** — visual quality should support usability.
+- **Think in systems** — consider how each part affects the whole product.
+- **Build with purpose** — solve real problems instead of adding features without reason.
+- **Iterate deliberately** — test, learn, and improve instead of assuming the first version is final.
+- **Keep learning** — develop design judgement and technical understanding together.
+
+## Current direction
+
+I'm focused on growing into a design engineer and product-focused software developer — strengthening my foundations in interface design, product thinking, software architecture, and implementation while building independent technology projects.
 
 ---
 
 <div align="center">
-  <sub><strong>ALKINDI DEV</strong> &nbsp;·&nbsp; Independent software development</sub>
+  <sub><strong>ALKINDI DEV</strong> &nbsp;·&nbsp; Design-minded engineering and independent product development</sub>
 </div>
