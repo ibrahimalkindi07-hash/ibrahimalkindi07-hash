@@ -2,60 +2,56 @@
 
   <img src="./assets/alkindi-dev-banner.webp" alt="ALKINDI DEV — Ibrahim Al-Kindi" width="100%" />
 
-  <p>
-    <strong>Independent Software Developer</strong><br/>
-    Building desktop software, communication platforms, and practical AI tools.
-  </p>
+  <p><strong>INDEPENDENT SOFTWARE DEVELOPER</strong></p>
+  <p>Desktop software · Communication platforms · Product engineering</p>
 
   <p>
-    <a href="https://github.com/ibrahimalkindi07-hash?tab=repositories">Repositories</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/ibrahimalkindi07-hash?tab=stars">Stars</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/ibrahimalkindi07-hash/nexa">NEXA</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/ibrahimalkindi07-hash/nexus-os">Nexus OS</a>
+    <a href="https://github.com/ibrahimalkindi07-hash?tab=repositories">EXPLORE REPOSITORIES</a>
+    &nbsp; / &nbsp;
+    <a href="https://github.com/ibrahimalkindi07-hash?tab=stars">STARRED PROJECTS</a>
   </p>
 
 </div>
 
 ---
 
-## About
+## Profile
 
-I'm **Ibrahim Al-Kindi**, an independent software developer interested in building useful products from the ground up.
+I'm **Ibrahim Al-Kindi**. I build software products and explore the engineering behind desktop applications, cross-platform communication, system interfaces, and practical AI tools.
 
-My work focuses on desktop applications, cross-platform communication software, system interfaces, and AI-assisted tools. I enjoy working across the product process — from interface design and implementation to testing and iteration.
+I care about the full product: how it looks, how it works, and how reliably its pieces fit together.
 
-## Selected projects
+## A systems view
+
+<p align="center">
+  <img src="./assets/software-systems-map.svg" alt="Isometric 3D diagram of software layers: interface, application, systems, and data" width="100%" />
+</p>
+
+## Selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ibrahimalkindi07-hash/nexa">NEXA</a></h3>
-      <p>A messaging and voice application for Windows and Android, built around spaces, channels, direct messages, and customisation.</p>
-      <p><sub>Kotlin · Android · Windows · Web technologies</sub></p>
-      <a href="https://github.com/ibrahimalkindi07-hash/nexa">View repository →</a>
+      <p>A messaging and voice platform for Windows and Android, built around workspaces, channels, and communication tools.</p>
+      <sub>Kotlin · Android · Windows</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ibrahimalkindi07-hash/nexus-os">Nexus OS</a></h3>
-      <p>A modular Windows desktop environment with a window manager, built-in applications, and a custom workspace interface.</p>
-      <p><sub>Electron · JavaScript · Windows</sub></p>
-      <a href="https://github.com/ibrahimalkindi07-hash/nexus-os">View repository →</a>
+      <p>A modular desktop environment for Windows with a custom workspace interface, window management, and built-in applications.</p>
+      <sub>Electron · JavaScript · Windows</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ibrahimalkindi07-hash/nova-ai">Nova AI</a></h3>
-      <p>A Windows desktop assistant and .NET command center, documenting multiple generations of the project.</p>
-      <p><sub>C# · .NET 8 · WPF · Python</sub></p>
-      <a href="https://github.com/ibrahimalkindi07-hash/nova-ai">View repository →</a>
+      <p>A Windows desktop assistant and .NET command center, developed across multiple iterations.</p>
+      <sub>C# · .NET · WPF · Python</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ibrahimalkindi07-hash/nexa-server">NEXA Server</a></h3>
-      <p>Private backend infrastructure supporting the NEXA application.</p>
-      <p><sub>Python · SQLite · WebRTC · Docker</sub></p>
-      <a href="https://github.com/ibrahimalkindi07-hash/nexa-server">Private repository</a>
+      <h3>NEXA Server</h3>
+      <p>Private backend infrastructure for the NEXA platform.</p>
+      <sub>Python · SQLite · WebRTC · Docker</sub>
     </td>
   </tr>
 </table>
@@ -63,22 +59,22 @@ My work focuses on desktop applications, cross-platform communication software, 
 ## Technologies & tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cs,dotnet,js,electron,kotlin,androidstudio,html,css,sqlite,docker,git,github,vscode&theme=dark" alt="Technologies and development tools" />
+  <img src="https://skillicons.dev/icons?i=python,cs,dotnet,js,electron,kotlin,androidstudio,html,css,sqlite,docker,git,github,vscode&theme=dark" alt="Python, C sharp, .NET, JavaScript, Electron, Kotlin, Android Studio, HTML, CSS, SQLite, Docker, Git, GitHub, and VS Code" />
 </div>
 
 <p align="center">
-  <sub>Desktop development · Cross-platform applications · UI engineering · Communication systems · Automation</sub>
+  <sub>Application development / UI engineering / System integration / Automation</sub>
 </p>
 
-## Development approach
+## How I work
 
-- Build practical software around clear user needs.
-- Keep interfaces focused, consistent, and easy to use.
-- Improve projects through testing and iteration.
-- Learn new tools and technologies while building.
+- Start with the product goal and user experience.
+- Build in small, testable pieces.
+- Keep interfaces clear and consistent.
+- Iterate, debug, and improve the implementation.
 
 ---
 
 <div align="center">
-  <sub><strong>ALKINDI DEV</strong> · Building ideas into software.</sub>
+  <sub><strong>ALKINDI DEV</strong> &nbsp;·&nbsp; Building ideas into software.</sub>
 </div>
