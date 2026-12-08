@@ -6,9 +6,9 @@
   <p>Desktop software · Communication platforms · Product engineering</p>
 
   <p>
-    <a href="https://github.com/ibrahimalkindi07-hash?tab=repositories">EXPLORE REPOSITORIES</a>
+    <a href="https://github.com/ibrahimalkindi07-hash?tab=repositories">REPOSITORIES</a>
     &nbsp; / &nbsp;
-    <a href="https://github.com/ibrahimalkindi07-hash?tab=stars">STARRED PROJECTS</a>
+    <a href="https://github.com/ibrahimalkindi07-hash?tab=stars">STARRED WORK</a>
   </p>
 
 </div>
@@ -17,64 +17,92 @@
 
 ## Profile
 
-I'm **Ibrahim Al-Kindi**. I build software products and explore the engineering behind desktop applications, cross-platform communication, system interfaces, and practical AI tools.
+I'm **Ibrahim Al-Kindi**, an independent software developer focused on building desktop applications, communication platforms, system interfaces, and practical AI software.
 
-I care about the full product: how it looks, how it works, and how reliably its pieces fit together.
+My work spans product design and implementation: shaping the user experience, structuring application components, integrating services, and improving reliability through iteration.
 
-## A systems view
+## Systems architecture
 
 <p align="center">
-  <img src="./assets/software-systems-map.svg" alt="Isometric 3D diagram of software layers: interface, application, systems, and data" width="100%" />
+  <img src="./assets/software-systems-map.svg" alt="Isometric software architecture diagram showing interface, application, systems, and data layers" width="100%" />
 </p>
 
-## Selected work
+## Engineering workflow
+
+<p align="center">
+  <img src="./assets/engineering-workflow.svg" alt="Engineering workflow: define, design, build, verify, and iterate" width="100%" />
+</p>
+
+## Selected projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ibrahimalkindi07-hash/nexa">NEXA</a></h3>
-      <p>A messaging and voice platform for Windows and Android, built around workspaces, channels, and communication tools.</p>
-      <sub>Kotlin · Android · Windows</sub>
+      <p>A cross-platform communication product concept for Windows and Android, organised around workspaces, channels, and direct communication.</p>
+      <sub>Product design · Application development · Communication</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ibrahimalkindi07-hash/nexus-os">Nexus OS</a></h3>
-      <p>A modular desktop environment for Windows with a custom workspace interface, window management, and built-in applications.</p>
-      <sub>Electron · JavaScript · Windows</sub>
+      <p>A Windows desktop environment project exploring a custom workspace interface, window management, and integrated applications.</p>
+      <sub>Desktop environment · Interface engineering</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ibrahimalkindi07-hash/nova-ai">Nova AI</a></h3>
-      <p>A Windows desktop assistant and .NET command center, developed across multiple iterations.</p>
+      <p>A Windows desktop assistant project developed through multiple iterations.</p>
       <sub>C# · .NET · WPF · Python</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>NEXA Server</h3>
-      <p>Private backend infrastructure for the NEXA platform.</p>
-      <sub>Python · SQLite · WebRTC · Docker</sub>
+      <h3><a href="https://github.com/ibrahimalkindi07-hash/nexa-server">NEXA Server</a></h3>
+      <p>Private backend repository associated with the NEXA application.</p>
+      <sub>Backend development</sub>
     </td>
   </tr>
 </table>
 
-## Technologies & tools
+## Engineering interests
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cs,dotnet,js,electron,kotlin,androidstudio,html,css,sqlite,docker,git,github,vscode&theme=dark" alt="Python, C sharp, .NET, JavaScript, Electron, Kotlin, Android Studio, HTML, CSS, SQLite, Docker, Git, GitHub, and VS Code" />
+| Area | Focus |
+|:--|:--|
+| Application engineering | Desktop and cross-platform software |
+| Interface engineering | Layout systems, usability, responsive UI |
+| Systems integration | Application services and platform components |
+| AI development | AI-assisted workflows and experimental software |
+| Product development | From early concept through implementation and refinement |
+
+## Technology stack
+
+**Languages & application development**
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=python,cs,dotnet,js,kotlin,html,css&theme=dark" alt="Python, C sharp, .NET, JavaScript, Kotlin, HTML and CSS" />
 </div>
 
-<p align="center">
-  <sub>Application development / UI engineering / System integration / Automation</sub>
-</p>
+**Platforms & infrastructure**
 
-## How I work
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=windows,electron,androidstudio,sqlite,docker,git,github&theme=dark" alt="Windows, Electron, Android Studio, SQLite, Docker, Git and GitHub" />
+</div>
 
-- Start with the product goal and user experience.
-- Build in small, testable pieces.
-- Keep interfaces clear and consistent.
-- Iterate, debug, and improve the implementation.
+**Development environment & AI tools**
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="Visual Studio Code" />
+  &nbsp; Codex &nbsp;·&nbsp; Claude
+</div>
+
+## Development principles
+
+- Prioritise a clear product purpose and usable interface.
+- Keep software components understandable and maintainable.
+- Build incrementally and verify changes.
+- Treat performance, reliability, and usability as part of the product.
+- Improve through testing, feedback, and iteration.
 
 ---
 
 <div align="center">
-  <sub><strong>ALKINDI DEV</strong> &nbsp;·&nbsp; Building ideas into software.</sub>
+  <sub><strong>ALKINDI DEV</strong> &nbsp;·&nbsp; Independent software development</sub>
 </div>
