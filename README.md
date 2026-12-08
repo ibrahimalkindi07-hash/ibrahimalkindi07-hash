@@ -1,27 +1,76 @@
-# Hi, I'm Ibrahim (`@ibrahimalkindi07-hash`)
+<div align="center">
+  <img src="./assets/header.svg" alt="Welcome to Ibrahim's Hub" width="100%" />
+</div>
 
-Builder of **messaging apps**, **desktop environments**, and **modular AI assistants**.
+<br/>
 
----
-
-## Project Portfolio
-
-### 1. Messaging & Social Apps
-| Project | Platforms | Highlights |
-|---|---|---|
-| **[Nexa](https://github.com/ibrahimalkindi07-hash/nexa)** | Windows (.NET WebView2), Android (Kotlin), Web | Discord-style messaging & voice app — download [`Nexa.exe` & `Nexa-Android.apk`](https://github.com/ibrahimalkindi07-hash/nexa/releases/tag/v2.0.0) and start chatting with zero server setup. Evolved from [`v0.1.0-gangchat`](https://github.com/ibrahimalkindi07-hash/nexa/tree/v0.1.0-gangchat) → [`v1.0.0-veilox`](https://github.com/ibrahimalkindi07-hash/nexa/tree/v1.0.0-veilox) → [`v2.0.0`](https://github.com/ibrahimalkindi07-hash/nexa/tree/v2.0.0). |
-
-### 2. Desktop Environments (OS)
-| Project | Stack | Highlights |
-|---|---|---|
-| **[Nexus OS](https://github.com/ibrahimalkindi07-hash/nexus-os)** | Electron, JavaScript, Node.js, HTML/CSS | Modular cyber-styled desktop workspace running on Windows with a window manager, boot sequence, lock screen, terminal, code editor, file browser, and built-in apps ([`v1.0.0`](https://github.com/ibrahimalkindi07-hash/nexus-os/tree/v1.0.0) → [`v2.0.0`](https://github.com/ibrahimalkindi07-hash/nexus-os/tree/v2.0.0)). |
-
-### 3. AI Assistants & Orchestrators
-| Project | Stack | Highlights |
-|---|---|---|
-| **[Nova AI](https://github.com/ibrahimalkindi07-hash/nova-ai)** | Python, Electron, C# (.NET 8), WPF, NAudio, System.Speech | Personal Windows AI assistant & Command Center across three generations: **v1 Jarvis** ([`v1.2.0-jarvis`](https://github.com/ibrahimalkindi07-hash/nova-ai/tree/v1.2.0-jarvis)) → **v2 Eclipse** ([`v2.0.0-eclipse-vault`](https://github.com/ibrahimalkindi07-hash/nova-ai/tree/v2.0.0-eclipse-vault) → [`v2.4.2-eclipse-phase1.3`](https://github.com/ibrahimalkindi07-hash/nova-ai/tree/v2.4.2-eclipse-phase1.3)) → **v3 Nova** ([`v3.1.0-nova`](https://github.com/ibrahimalkindi07-hash/nova-ai/tree/v3.1.0-nova)). |
+<div align="center">
+  <a href="https://github.com/ibrahimalkindi07-hash/nexa">
+    <img src="https://img.shields.io/badge/Nexa-Messaging%20%26%20Voice-7c3aed?style=for-the-badge&logo=discord&logoColor=white" alt="Nexa" />
+  </a>
+  <a href="https://github.com/ibrahimalkindi07-hash/nexus-os">
+    <img src="https://img.shields.io/badge/Nexus%20OS-Desktop%20Environment-2563eb?style=for-the-badge&logo=electron&logoColor=white" alt="Nexus OS" />
+  </a>
+  <a href="https://github.com/ibrahimalkindi07-hash/nova-ai">
+    <img src="https://img.shields.io/badge/Nova%20AI-Command%20Center-10b981?style=for-the-badge&logo=dotnet&logoColor=white" alt="Nova AI" />
+  </a>
+</div>
 
 ---
 
-## Core Technologies
-`Python` · `C# / .NET 8 / WPF` · `JavaScript / Electron` · `Kotlin / Android` · `SQLite`
+### 📊 GitHub Overview, Isometric Contributions & Languages
+
+<div align="center">
+  <img src="./metrics-overview.svg" alt="GitHub Overview & Isometric Contributions" width="100%" />
+</div>
+
+### ⏱️ Coding Habits & Activity
+
+<div align="center">
+  <img src="./metrics-habits.svg" alt="Coding Habits & Activity" width="100%" />
+</div>
+
+---
+
+### 🛠️ Tech Stack & Mastered Technologies
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,cs,dotnet,js,react,electron,kotlin,androidstudio,html,css,sqlite,docker,git,github,vscode&theme=dark" alt="Tech Stack" />
+</div>
+
+---
+
+### 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/ibrahimalkindi07-hash/nexa">💬 Nexa</a></h3>
+      <p><b>Messaging &amp; Voice Suite</b></p>
+      <p>Discord-style messaging app for Windows &amp; Android — download and chat with zero server setup.</p>
+      <p>
+        <a href="https://github.com/ibrahimalkindi07-hash/nexa/releases/tag/v2.0.0"><code>v2.0.0 Release (.exe / .apk)</code></a><br/>
+        <sub><code>Gang Chat</code> → <code>Veilox</code> → <code>Nexa</code></sub>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/ibrahimalkindi07-hash/nexus-os">🖥️ Nexus OS</a></h3>
+      <p><b>Electron Desktop Environment</b></p>
+      <p>Modular cyber-styled Windows workspace with a window manager, boot sequence, lock screen, terminal, code editor, and built-in apps.</p>
+      <p>
+        <a href="https://github.com/ibrahimalkindi07-hash/nexus-os/tree/v2.0.0"><code>v2.0.0</code></a> ·
+        <a href="https://github.com/ibrahimalkindi07-hash/nexus-os/tree/v1.0.0"><code>v1.0.0</code></a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/ibrahimalkindi07-hash/nova-ai">🤖 Nova AI</a></h3>
+      <p><b>.NET 8 WPF AI Command Center</b></p>
+      <p>Windows AI assistant &amp; orchestrator across three full generational rewrites.</p>
+      <p>
+        <a href="https://github.com/ibrahimalkindi07-hash/nova-ai/tree/v1.2.0-jarvis"><code>v1 Jarvis</code></a> →
+        <a href="https://github.com/ibrahimalkindi07-hash/nova-ai/tree/v2.4.2-eclipse-phase1.3"><code>v2 Eclipse</code></a> →
+        <a href="https://github.com/ibrahimalkindi07-hash/nova-ai/tree/v3.1.0-nova"><code>v3 Nova</code></a>
+      </p>
+    </td>
+  </tr>
+</table>
