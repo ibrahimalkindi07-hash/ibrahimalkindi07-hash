@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450" role="img" aria-labelledby="title desc">
+<title id="title">ALKINDI DEV — Ibrahim Al-Kindi</title>
+<desc id="desc">A dark monochrome GitHub profile banner with a custom angular A emblem, developer identity and restrained technical geometry.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="450" gradientUnits="userSpaceOnUse"><stop stop-color="#080a0d"/><stop offset=".55" stop-color="#050607"/><stop offset="1" stop-color="#101318"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#aeb5bf"/><stop offset="1" stop-color="#555d68"/></linearGradient>
+  <radialGradient id="orb" cx="0" cy="0" r="1" gradientTransform="translate(600 145) rotate(90) scale(270 430)" gradientUnits="userSpaceOnUse"><stop stop-color="#333b47" stop-opacity=".42"/><stop offset="1" stop-color="#090b0f" stop-opacity="0"/></radialGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#6f7782" stop-opacity="0"/><stop offset=".5" stop-color="#aeb5bf" stop-opacity=".7"/><stop offset="1" stop-color="#6f7782" stop-opacity="0"/></linearGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<rect width="1200" height="450" rx="14" fill="url(#bg)"/>
+<rect width="1200" height="450" rx="14" fill="url(#orb)"/>
+<circle cx="600" cy="132" r="240" fill="none" stroke="#d7dce3" stroke-opacity=".11" stroke-width="1"/>
+<path d="M360 190a240 240 0 0 1 480 0" stroke="#c5ccd6" stroke-opacity=".17" stroke-width="1.5" fill="none"/>
+<path d="M0 84h170l54-54h180M1200 365h-150l-62 62H830" stroke="#929ba8" stroke-opacity=".42" fill="none"/>
+<path d="M0 112h146l68-68h132M1200 338h-125l-73 73H860" stroke="#737d8a" stroke-opacity=".16" fill="none"/>
+<path d="M40 0L0 40v96M1160 450l40-40v-96" stroke="#c6cdd6" stroke-opacity=".55" fill="none"/>
+<g fill="#d8dde5" opacity=".55"><circle cx="180" cy="74" r="1.3"/><circle cx="286" cy="42" r="1"/><circle cx="940" cy="62" r="1.2"/><circle cx="1050" cy="115" r="1"/><circle cx="100" cy="320" r="1"/><circle cx="1100" cy="290" r="1.2"/></g>
+<g transform="translate(88 164)">
+  <path d="M0 0h7v54H0z" fill="#d9dee6"/>
+  <text x="24" y="18" fill="#e5e9ef" font-family="Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="4" font-weight="600">&gt;_</text>
+  <text x="24" y="54" fill="#aeb6c1" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="2.5">DEVELOPER</text>
+  <text x="24" y="79" fill="#aeb6c1" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="2.5">&amp; TECH ENTHUSIAST</text>
+  <path d="M24 101h72" stroke="#8b949e" stroke-width="1.5"/>
+</g>
+<g transform="translate(345 139)">
+  <path d="M0 135 72 0l72 135-35-15-37-72-38 72z" fill="url(#metal)"/>
+  <path d="M54 101 91 86l40 13-22 11-31-7-24 8z" fill="#858e9a"/>
+</g>
+<path d="M548 132v176" stroke="#c5ccd6" stroke-opacity=".72" stroke-width="1.5"/>
+<text x="594" y="216" fill="#f3f5f8" font-family="Segoe UI,Arial,sans-serif" font-size="66" font-weight="700" letter-spacing="3">ALKINDI DEV</text>
+<text x="600" y="260" fill="#aeb6c1" font-family="Segoe UI,Arial,sans-serif" font-size="19" letter-spacing="6">BUILD  •  INNOVATE  •  CREATE</text>
+<path d="M594 287h505" stroke="url(#line)" stroke-width="1"/>
+<text x="600" y="324" fill="#7f8996" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="2.2">SOFTWARE  /  DESKTOP APPS  /  AI &amp; SYSTEMS</text>
+<path d="M1065 166v112" stroke="#9aa3af" stroke-opacity=".65"/>
+<text x="1090" y="206" fill="#b9c0ca" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="2">TURNING IDEAS</text>
+<text x="1090" y="231" fill="#b9c0ca" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="2">INTO REALITY</text>
+<g transform="translate(1112 44)" fill="#c8ced7" opacity=".9">
+  <path d="M18 0C8 0 0 8 0 18c0 8 5 15 12 17 1 0 2-1 2-2v-4c-5 1-6-2-6-2-1-2-2-2-2-2-2-1 0-1 0-1 2 0 3 2 3 2 2 3 5 2 6 1 0-1 1-2 1-2-4 0-8-2-8-8 0-2 1-4 2-5 0-1-1-3 0-5 0 0 2-1 5 2 2-1 5-1 7 0 3-3 5-2 5-2 1 2 0 4 0 5 2 1 2 3 2 5 0 6-4 8-8 8 1 1 1 2 1 3v5c0 1 1 2 2 2 7-2 12-9 12-17C36 8 28 0 18 0z"/>
+</g>
+<path d="M64 388h1072" stroke="#77818e" stroke-opacity=".23"/>
+<text x="88" y="416" fill="#68727f" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="3">INDEPENDENT SOFTWARE DEVELOPER</text>
+<text x="1112" y="416" fill="#68727f" font-family="Consolas,monospace" font-size="11" text-anchor="end">ALKINDI.DEV</text>
+</svg>
