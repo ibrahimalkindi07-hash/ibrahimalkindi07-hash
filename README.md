@@ -1,85 +1,84 @@
 <div align="center">
+
   <img src="./assets/alkindi-dev-banner.webp" alt="ALKINDI DEV — Ibrahim Al-Kindi" width="100%" />
-  <br/><br/>
-  <a href="https://github.com/ibrahimalkindi07-hash?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-30363d?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
-  <a href="https://github.com/ibrahimalkindi07-hash/nexa"><img src="https://img.shields.io/badge/NEXA-Messaging%20%26%20Voice-5865F2?style=for-the-badge" alt="NEXA" /></a>
-  <a href="https://github.com/ibrahimalkindi07-hash/nexus-os"><img src="https://img.shields.io/badge/Nexus%20OS-Desktop%20Environment-2563EB?style=for-the-badge" alt="Nexus OS" /></a>
-  <a href="https://github.com/ibrahimalkindi07-hash/nova-ai"><img src="https://img.shields.io/badge/Nova-Desktop%20Assistant-238636?style=for-the-badge" alt="Nova" /></a>
+
+  <p>
+    <strong>Independent Software Developer</strong><br/>
+    Building desktop software, communication platforms, and practical AI tools.
+  </p>
+
+  <p>
+    <a href="https://github.com/ibrahimalkindi07-hash?tab=repositories">Repositories</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/ibrahimalkindi07-hash?tab=stars">Stars</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/ibrahimalkindi07-hash/nexa">NEXA</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/ibrahimalkindi07-hash/nexus-os">Nexus OS</a>
+  </p>
+
 </div>
 
 ---
 
 ## About
 
-I'm **Ibrahim Al-Kindi**, an independent software developer building desktop applications, communication platforms, and practical AI tools.
+I'm **Ibrahim Al-Kindi**, an independent software developer interested in building useful products from the ground up.
 
-I enjoy taking ideas from an early concept to a working product — shaping the interface, building the software, and improving it through testing and iteration.
+My work focuses on desktop applications, cross-platform communication software, system interfaces, and AI-assisted tools. I enjoy working across the product process — from interface design and implementation to testing and iteration.
 
-## GitHub Overview & Activity
-
-<div align="center">
-  <img src="./metrics-overview.svg" alt="GitHub overview, contribution activity and language metrics" width="100%" />
-  <br/><br/>
-  <img src="./metrics-habits.svg" alt="Coding habits and contribution patterns" width="100%" />
-</div>
-
-## Featured Projects
+## Selected projects
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/ibrahimalkindi07-hash/nexa">NEXA</a></h3>
-      <p><b>Messaging &amp; Voice Platform</b></p>
-      <p>Messaging and voice application for Windows and Android, with workspaces and customisation.</p>
-      <p><sub>Kotlin · Android · Windows · Chat · Messaging</sub></p>
+      <p>A messaging and voice application for Windows and Android, built around spaces, channels, direct messages, and customisation.</p>
+      <p><sub>Kotlin · Android · Windows · Web technologies</sub></p>
+      <a href="https://github.com/ibrahimalkindi07-hash/nexa">View repository →</a>
     </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/ibrahimalkindi07-hash/nexa-server">NEXA Server</a></h3>
-      <p><b>Backend Infrastructure</b></p>
-      <p>Private backend for NEXA, with SQLite persistence, WebRTC/Coturn and Docker deployment.</p>
-      <p><sub>Python · SQLite · WebRTC · Docker</sub></p>
-    </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/ibrahimalkindi07-hash/nexus-os">Nexus OS</a></h3>
-      <p><b>Desktop Environment</b></p>
-      <p>Modular Windows desktop environment with a window manager, lock screen and built-in applications.</p>
+      <p>A modular Windows desktop environment with a window manager, built-in applications, and a custom workspace interface.</p>
       <p><sub>Electron · JavaScript · Windows</sub></p>
+      <a href="https://github.com/ibrahimalkindi07-hash/nexus-os">View repository →</a>
     </td>
   </tr>
   <tr>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/ibrahimalkindi07-hash/nova-ai">Nova</a></h3>
-      <p><b>Windows AI Assistant</b></p>
-      <p>Personal Windows assistant and .NET 8 WPF command center, evolved through multiple generations.</p>
-      <p><sub>C# · .NET · WPF · Python</sub></p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ibrahimalkindi07-hash/nova-ai">Nova AI</a></h3>
+      <p>A Windows desktop assistant and .NET command center, documenting multiple generations of the project.</p>
+      <p><sub>C# · .NET 8 · WPF · Python</sub></p>
+      <a href="https://github.com/ibrahimalkindi07-hash/nova-ai">View repository →</a>
     </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/ibrahimalkindi07-hash/jarvis-assistant">Jarvis Assistant</a></h3>
-      <p><b>Voice &amp; Automation</b></p>
-      <p>Hands-free desktop voice and automation assistant for Windows.</p>
-      <p><sub>Python · Speech Recognition · Automation</sub></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/ibrahimalkindi07-hash/father-research-ai">Research Assistant</a></h3>
-      <p><b>Desktop Research Tool</b></p>
-      <p>Windows research assistant with screen capture, OCR, voice input and browser research.</p>
-      <p><sub>C# · WPF · OCR · Playwright</sub></p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ibrahimalkindi07-hash/nexa-server">NEXA Server</a></h3>
+      <p>Private backend infrastructure supporting the NEXA application.</p>
+      <p><sub>Python · SQLite · WebRTC · Docker</sub></p>
+      <a href="https://github.com/ibrahimalkindi07-hash/nexa-server">Private repository</a>
     </td>
   </tr>
 </table>
 
-## Technology Stack
+## Technologies & tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cs,dotnet,js,electron,kotlin,androidstudio,html,css,sqlite,docker,git,github,vscode&theme=dark" alt="Technology stack" />
+  <img src="https://skillicons.dev/icons?i=python,cs,dotnet,js,electron,kotlin,androidstudio,html,css,sqlite,docker,git,github,vscode&theme=dark" alt="Technologies and development tools" />
 </div>
 
-<div align="center">
-  <sub>Desktop applications · Cross-platform development · UI engineering · Communication systems · Automation</sub>
-</div>
+<p align="center">
+  <sub>Desktop development · Cross-platform applications · UI engineering · Communication systems · Automation</sub>
+</p>
+
+## Development approach
+
+- Build practical software around clear user needs.
+- Keep interfaces focused, consistent, and easy to use.
+- Improve projects through testing and iteration.
+- Learn new tools and technologies while building.
 
 ---
 
 <div align="center">
-  <sub><b>ALKINDI DEV</b> · Building ideas into software.</sub>
+  <sub><strong>ALKINDI DEV</strong> · Building ideas into software.</sub>
 </div>
